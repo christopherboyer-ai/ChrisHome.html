@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Style the header */
+header {
+  background-color: rgb(232, 206, 13);
+  padding: 30px;
+  text-align: center;
+  font-size: 35px;
+  color: white;
+}
+
+/* Create two columns/boxes that floats next to each other */
+nav {
+  float: left;
+  width: 30%;
+  height: 300px; /* only for demonstration, should be removed */
+  background: rgb(12, 12, 12);
+  padding: 20px;
+}
+
+/* Style the list inside the menu */
+nav ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+article {
+  float: left;
+  padding: 20px;
+  width: 70%;
+  background-color: #f1f1f1;
+  height: 300px; /* only for demonstration, should be removed */
+}
+
+/* Clear floats after the columns */
+section::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Style the footer */
+footer {
+  background-color: #777;
+  padding: 10px;
+  text-align: center;
+  color: white;
+}
+
+/* Responsive layout - makes the two columns/boxes stack on top of each other instead of next to each other, on small screens */
+@media (max-width: 600px) {
+  nav, article {
+    width: 100%;
+    height: auto;
+  }
+}
+</style>
+
+</head>
+<body>
+
+
+<header>
+  <h2>Innovation Educator</h2>
+  <h4>Philadelphia, The Hidden Genius Project Program</h4>
+</header>
+<img src="https://s48686.pcdn.co/wp-content/uploads/1/2020/09/652b60a7-thehiddengeniusproject-logo.png" height="600" width="900">
+<section>
+  <nav>
+    <img src="/Users/admin/Desktop/Tya_Website/Webpages/IMG_0279.jpg" 
+   alt="Mountain" width="175" height="150">
+    <ul>
+    <!-- Tells the browser to look inside the Webpages folder -->
+    <a href="file:///Users/admin/Desktop/Tya_Website/Webpages/About_it.html">About Me</a>
+   
+    </ul>
+  </nav>
+  
+  <article>
+    <h1>I'm Christopher Boyer</h1>
+    <p>As of 2025 - 2026, I'm 15 years old and I am calm and nice.</p>
+    <p>What I like to do is build, draw and relax. I also like to watch comedy TV and action movies. My favorite subject is science, because I like to learn physics and like to do labs and experiments.</p>
+    <p>I went to 4 different schools, 1 elementary, Saint Raymonds, 2 charter, Laboratory Charter and Russell Byers, and 1 high school, Lankenau. The career of my interest is doing computer science.</p>
+    <p>I got to join the Hidden Genius Project, because I heard that the participants that do join get paid by doing their work, do some coding, and there weren't many other summer programs to join, because I was too old to join, and some of them were sports and I don't do sports.</p>
+
+  </article>
+</section>
+
+<footer>
+  <p>Footer</p>
+</footer>
+
+</body>
+</html>
+
